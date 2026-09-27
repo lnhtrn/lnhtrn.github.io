@@ -19,15 +19,6 @@ export const portfolioData: Portfolio[] = [
   //   award: ""
   // },
   {
-    title: "Making Service Robots Playful and Fun for Blind and Low Vision People",
-    description: "A Wizard-of-Oz study on designing playful and fun service robots for blind and low vision people.",
-    // technologies: ["C#", "Unity", "Sentis", "Python"],
-    projectUrl: "/food-delivery",
-    imageUrl: "",
-    codeUrl: "",
-    award: ""
-  },
-  {
     title: "AR Housework Assistant for Individuals with Executive Dysfunction",
     description: "Enabled context-aware task prompting for individuals with ADHD by integrating real-time object recognition into an Meta Quest 3S to reduce executive dysfunction during household chores.",
     technologies: ["C#", "Unity", "Sentis", "Python"],
