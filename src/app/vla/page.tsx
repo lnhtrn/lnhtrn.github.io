@@ -31,7 +31,7 @@ export default function VLAPage() {
               </h1>
 
               <p className="font-serif text-sm text-zinc-700 leading-relaxed">
-                This project investigates the presence of racial bias in Vision-Language Assistants (VLAs) used in hiring systems. Through a series of experiments and analyses, we demonstrate that VLAs can carry stereotypes and biases that may negatively impact candidates' chances of being hired. The findings highlight the importance of addressing bias in AI systems to ensure fair and equitable outcomes in workplace settings. 
+                This project investigates the presence of racial bias in Vision-Language Assistants (VLAs) used in hiring systems. Through a series of experiments and analyses, we demonstrate that VLAs can carry stereotypes and biases that may negatively impact candidates&apos; chances of being hired. The findings highlight the importance of addressing bias in AI systems to ensure fair and equitable outcomes in workplace settings. 
               </p>
             </section>
 
