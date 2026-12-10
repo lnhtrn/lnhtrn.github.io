@@ -31,14 +31,6 @@ export default function Home() {
           {/* Right Column - Scrolling Content */}
           <div className="col-span-12 md:col-span-7 md:col-start-6 space-y-24">
             {/* About section is typically first */}
-            {/*aboutMe.description && (
-              <section>
-                <p
-                  className="font-serif text-sm leading-relaxed text-zinc-700 [&_a]:underline [&_a]:text-zinc-900 [&_a:hover]:text-zinc-600"
-                  dangerouslySetInnerHTML={{ __html: aboutMe.description }}
-                />
-              </section>
-            )*/}
             {aboutMe.description && (
               <section className="space-y-4">
                 {aboutMe.description.split('\n\n').map((paragraph, idx) => (
@@ -50,6 +42,16 @@ export default function Home() {
                 ))}
               </section>
             )}
+            {/* Internship seeking callout */}
+              <section>
+                <div className="rounded-md border border-emerald-200 bg-emerald-50 px-4 py-3 flex items-start gap-3">
+                  <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-emerald-500" aria-hidden="true" />
+                  <p className="font-serif text-sm leading-relaxed text-emerald-900">
+                    <span className="font-semibold">Actively seeking:</span> Summer 2027 Research
+                    Internships in Human–AI Interaction, Sociotechnical AI, and AI Evaluation.
+                  </p>
+                </div>
+              </section>
             {/* Map through sectionOrder to render sections in correct order */}
             {sectionOrder.map((sectionName) => {
               // Most of this is redundant... but in case it needs to be unique.

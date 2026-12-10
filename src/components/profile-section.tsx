@@ -144,15 +144,18 @@ export function ProfileSection({ aboutMe }: ProfileSectionProps) {
               </a>
             </>
           )}
-          <a
-            href={`mailto:${aboutMe.email}`}
-            className="inline-flex items-center gap-2 text-sm text-zinc-600 hover:text-zinc-900 transition-colors"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Mail size={14} />
-            {aboutMe.email}
-          </a>
+          {aboutMe.email && (
+            <>
+              <br />
+              <a
+                href={`mailto:${aboutMe.email}`}
+                className="inline-flex items-center gap-2 text-sm text-zinc-600 hover:text-zinc-900 transition-colors"
+              >
+                <Mail size={14} />
+                {aboutMe.email}
+              </a>
+            </>
+          )}            
         </div>
       </div>
     </div>
