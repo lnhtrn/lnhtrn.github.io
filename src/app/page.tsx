@@ -157,24 +157,6 @@ export default function Home() {
                       </section>
                     )
                   );
-                // case Section.WorkExperience:
-                  return (
-                    workExperienceData.length > 0 && (
-                      <section key={sectionName}>
-                        <h2 className="font-serif text-md mb-12 tracking-wide uppercase">
-                          Work Experience
-                        </h2>
-                        <div className="space-y-12">
-                          {workExperienceData.map((experience, index) => (
-                            <ExperienceEntry
-                              key={index}
-                              experience={experience}
-                            />
-                          ))}
-                        </div>
-                      </section>
-                    )
-                  );
                 default:
                   return null;
               }

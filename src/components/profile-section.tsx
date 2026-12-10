@@ -88,15 +88,6 @@ export function ProfileSection({ aboutMe }: ProfileSectionProps) {
           )}
         </div>
         <div className="space-y-2">
-          <a
-            href={`mailto:${aboutMe.email}`}
-            className="inline-flex items-center gap-2 text-sm text-zinc-600 hover:text-zinc-900 transition-colors"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Mail size={14} />
-            {aboutMe.email}
-          </a>
           {aboutMe.googleScholarUrl && (
             <>
               <br />
@@ -153,6 +144,15 @@ export function ProfileSection({ aboutMe }: ProfileSectionProps) {
               </a>
             </>
           )}
+          <a
+            href={`mailto:${aboutMe.email}`}
+            className="inline-flex items-center gap-2 text-sm text-zinc-600 hover:text-zinc-900 transition-colors"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Mail size={14} />
+            {aboutMe.email}
+          </a>
         </div>
       </div>
     </div>
