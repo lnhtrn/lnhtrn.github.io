@@ -23,7 +23,7 @@ export const portfolioData: Portfolio[] = [
     description: "A Wizard-of-Oz study on designing playful and fun service robots for blind and low vision people.",
     // technologies: ["C#", "Unity", "Sentis", "Python"],
     projectUrl: "/food-delivery",
-    imageUrl: "",
+    imageUrl: "/images/Thumbnail_BLV_Robot.png",
     codeUrl: "",
     award: ""
   },
@@ -32,7 +32,7 @@ export const portfolioData: Portfolio[] = [
     description: "Enabled context-aware task prompting for individuals with ADHD by integrating real-time object recognition into an Meta Quest 3S to reduce executive dysfunction during household chores.",
     technologies: ["C#", "Unity", "Sentis", "Python"],
     projectUrl: "/adhd-assist",
-    imageUrl: "",
+    imageUrl: "/images/Thumbnail_ADHD.png",
     codeUrl: "",
     award: ""
   },
@@ -45,51 +45,51 @@ export const portfolioData: Portfolio[] = [
   //   codeUrl: "https://github.com/lnhtrn/VLA-Workspace",
   //   award: "Poster Presentation at ACM NYCWiC '25"
   // },
-  {
-    title: "URHungry - DandyHack",
-    description: "A web platform developed by Python and Taipy, enabling students to merge orders and collectively meet minimum price requirements for free shipping from popular grocery stores.",
-    technologies: ["Python", "Taipy", "CSS", "pandas"],
-    projectUrl: "https://github.com/javac0f/URHungry/",
-    imageUrl: "",
-    codeUrl: "https://github.com/javac0f/URHungry/",
-    award: ""
-  },
-  {
-    title: "DoubletDetection - GIDS Biomedical Data Science Hackathon",
-    description: "Implementation and optimization of DoubletDetection to predict doublet cells in single cell sequencing data, achieving a MCC score of 0.556.",
-    technologies: ["Python", "DoubletDetection", "numpy", "pandas", "matplotlib", "seaborn"],
-    projectUrl: "https://github.com/lnhtrn/Hackathon-Summer-2023",
-    imageUrl: "",
-    codeUrl: "https://github.com/lnhtrn/Hackathon-Summer-2023",
-    award: "First place Undergraduate Division"
-  },
-  {
-    title: "MRC with Increased Negative Samples",
-    description: "Analysis of DeBERTa v3's performance on SQuAD 2.0 dataset, with and without generated negative samples.",
-    technologies: ["Python", "Huggingface", "Transformer", "TensorFlow", "PyTorch", "numpy", "pandas", "matplotlib", "seaborn"],
-    projectUrl: "https://github.com/lnhtrn/SQuAD-DeBERTa-negative-samples",
-    imageUrl: "",
-    codeUrl: "https://github.com/lnhtrn/SQuAD-DeBERTa-negative-samples",
-    award: ""
-  },
-  {
-    title: "GoodSoup - DandyHack",
-    description: "A project that analyzes students’ allergies and food restrictions on University of Rochester's Dining Service’s daily recipes.",
-    technologies: ["Python", "API", "numpy", "pandas"],
-    projectUrl: "https://devpost.com/software/goodsoup",
-    imageUrl: "",
-    codeUrl: "https://devpost.com/software/goodsoup",
-    award: "Winner of Community Track"
-  },
-  {
-    title: "Rocky Road - CSC 214 Hackathon",
-    description: "An endless running game inspired by University of Rochester's mascot Rocky.",
-    technologies: ["Swift (iOS)", "Figma"],
-    projectUrl: "https://github.com/lnhtrn/Rocky-Road",
-    imageUrl: "",
-    codeUrl: "https://github.com/lnhtrn/Rocky-Road",
-    award: "Second place - Silver Joker prize"
-  },
+  // {
+  //   title: "URHungry - DandyHack",
+  //   description: "A web platform developed by Python and Taipy, enabling students to merge orders and collectively meet minimum price requirements for free shipping from popular grocery stores.",
+  //   technologies: ["Python", "Taipy", "CSS", "pandas"],
+  //   projectUrl: "https://github.com/javac0f/URHungry/",
+  //   imageUrl: "",
+  //   codeUrl: "https://github.com/javac0f/URHungry/",
+  //   award: ""
+  // },
+  // {
+  //   title: "DoubletDetection - GIDS Biomedical Data Science Hackathon",
+  //   description: "Implementation and optimization of DoubletDetection to predict doublet cells in single cell sequencing data, achieving a MCC score of 0.556.",
+  //   technologies: ["Python", "DoubletDetection", "numpy", "pandas", "matplotlib", "seaborn"],
+  //   projectUrl: "https://github.com/lnhtrn/Hackathon-Summer-2023",
+  //   imageUrl: "",
+  //   codeUrl: "https://github.com/lnhtrn/Hackathon-Summer-2023",
+  //   award: "First place Undergraduate Division"
+  // },
+  // {
+  //   title: "MRC with Increased Negative Samples",
+  //   description: "Analysis of DeBERTa v3's performance on SQuAD 2.0 dataset, with and without generated negative samples.",
+  //   technologies: ["Python", "Huggingface", "Transformer", "TensorFlow", "PyTorch", "numpy", "pandas", "matplotlib", "seaborn"],
+  //   projectUrl: "https://github.com/lnhtrn/SQuAD-DeBERTa-negative-samples",
+  //   imageUrl: "",
+  //   codeUrl: "https://github.com/lnhtrn/SQuAD-DeBERTa-negative-samples",
+  //   award: ""
+  // },
+  // {
+  //   title: "GoodSoup - DandyHack",
+  //   description: "A project that analyzes students’ allergies and food restrictions on University of Rochester's Dining Service’s daily recipes.",
+  //   technologies: ["Python", "API", "numpy", "pandas"],
+  //   projectUrl: "https://devpost.com/software/goodsoup",
+  //   imageUrl: "",
+  //   codeUrl: "https://devpost.com/software/goodsoup",
+  //   award: "Winner of Community Track"
+  // },
+  // {
+  //   title: "Rocky Road - CSC 214 Hackathon",
+  //   description: "An endless running game inspired by University of Rochester's mascot Rocky.",
+  //   technologies: ["Swift (iOS)", "Figma"],
+  //   projectUrl: "https://github.com/lnhtrn/Rocky-Road",
+  //   imageUrl: "",
+  //   codeUrl: "https://github.com/lnhtrn/Rocky-Road",
+  //   award: "Second place - Silver Joker prize"
+  // },
   // {
   //   title: "Reversi",
   //   description: "A Java implementation of the game Reversi/Othello. The computer's logic is determined by randomization or Minimax algorithm.",

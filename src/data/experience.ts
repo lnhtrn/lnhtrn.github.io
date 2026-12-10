@@ -10,7 +10,16 @@ export interface Experience {
 
 export const researchExperienceData: Experience[] = [
   {
-    date: "Feb 2025–Present",
+    date: "Feb 2026–Present",
+    title: "Graduate Research Assistant",
+    company: "CCIA NJIT Lab",
+    description:
+      "Research Blind and Low Vision (BLV) with AI systems: AI Glasses and Smart Food Delivery Robots. Conducted interview studies, surveys, Wizard-of-Oz studies to evaluate BLV users' interactions, trust, and privacy concerns.",
+    advisor: "Dr. Sooyeon Lee",
+    companyUrl: "", 
+  },
+  {
+    date: "Feb 2025–Dec 2025",
     title: "Research Assistant",
     company: "ROC-HCI BEAR Lab",
     description:
@@ -28,7 +37,7 @@ export const researchExperienceData: Experience[] = [
   //   companyUrl: "https://www.hci.rochester.edu", // same lab
   // },
   {
-    date: "Sep 2024–Present",
+    date: "Sep 2024–Sep 2025",
     title: "Data Science Research Assistant",
     company: "Dye Lab, University of Rochester Medical Center",
     description:
