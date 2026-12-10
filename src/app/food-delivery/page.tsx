@@ -66,7 +66,7 @@ export default function FoodDeliveryPage() {
              <div className="mt-6">
                <iframe
                  className="w-full h-full rounded-sm"
-                 src="../src/images/Final_Report_Group1.pdf" 
+                 src="/data/Final_Report_Group1.pdf" 
                  title="Full report"
                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                  allowFullScreen

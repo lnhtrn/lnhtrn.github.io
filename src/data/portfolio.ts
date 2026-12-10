@@ -36,15 +36,15 @@ export const portfolioData: Portfolio[] = [
     codeUrl: "",
     award: ""
   },
-  // {
-  //   title: "Investigation of Racial Bias in Vision-Language Assistants in Workplace Settings",
-  //   description: "Detect and analyze bias in Vision-Language Assistants (VLAs) used for hiring systems, showcasing that VLAs carried stereotypes and bias in them that can potentially harm candidate's chances of getting hired.",
-  //   technologies: ["Python", "Transformers", "Vision-Language Model"],
-  //   projectUrl: "https://github.com/lnhtrn/VLA-Workspace",
-  //   imageUrl: "",
-  //   codeUrl: "https://github.com/lnhtrn/VLA-Workspace",
-  //   award: "Poster Presentation at ACM NYCWiC '25"
-  // },
+  {
+    title: "Investigation of Racial Bias in Vision-Language Assistants in Workplace Settings",
+    description: "Detect and analyze bias in Vision-Language Assistants (VLAs) used for hiring systems, showcasing that VLAs carried stereotypes and bias in them that can potentially harm candidate's chances of getting hired.",
+    technologies: ["Python", "Transformers", "Vision-Language Model"],
+    projectUrl: "/vla",
+    imageUrl: "",
+    codeUrl: "https://github.com/lnhtrn/VLA-Workspace",
+    award: "Poster Presentation at ACM NYCWiC '25"
+  },
   // {
   //   title: "URHungry - DandyHack",
   //   description: "A web platform developed by Python and Taipy, enabling students to merge orders and collectively meet minimum price requirements for free shipping from popular grocery stores.",
