@@ -71,21 +71,6 @@ export default function Home() {
                       </section>
                     )
                   );
-                case Section.Education:
-                  return (
-                    educationData.length > 0 && (
-                      <section key={sectionName}>
-                        <h2 className="font-serif text-zinc-700 mb-12 tracking-wide uppercase">
-                          Education
-                        </h2>
-                        <div className="space-y-12">
-                          {educationData.map((education, index) => (
-                            <EducationEntry key={index} education={education} />
-                          ))}
-                        </div>
-                      </section>
-                    )
-                  );
                 case Section.Publication:
                   return (
                     publicationData.length > 0 && (
@@ -101,6 +86,21 @@ export default function Home() {
                                 <div className="h-px bg-zinc-200 my-8" />
                               )}
                             </div>
+                          ))}
+                        </div>
+                      </section>
+                    )
+                  );
+                case Section.Education:
+                  return (
+                    educationData.length > 0 && (
+                      <section key={sectionName}>
+                        <h2 className="font-serif text-zinc-700 mb-12 tracking-wide uppercase">
+                          Education
+                        </h2>
+                        <div className="space-y-12">
+                          {educationData.map((education, index) => (
+                            <EducationEntry key={index} education={education} />
                           ))}
                         </div>
                       </section>
@@ -157,7 +157,7 @@ export default function Home() {
                       </section>
                     )
                   );
-                case Section.WorkExperience:
+                // case Section.WorkExperience:
                   return (
                     workExperienceData.length > 0 && (
                       <section key={sectionName}>
