@@ -35,17 +35,18 @@ export default function VLAPage() {
               </p>
             </section>
 
-             {/* Full report attachment embedded here */}
-             <div className="mt-6">
-               <iframe
-                 className="w-full h-full rounded-sm"
-                 src="/data/VLAPosterPresentation.pdf" 
-                 title="Full report"
-                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                 allowFullScreen
-               />
-             </div>
-
+            {/* Poster */}
+            <section className="space-y-4">
+              {/* Full report attachment embedded here */}
+              <div className="mt-6">
+                <iframe
+                  className="w-full h-full rounded-sm"
+                  src="/data/VLAPosterPresentation.pdf" 
+                  title="Poster Presented"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              </div>
             </section>
 
           </div>

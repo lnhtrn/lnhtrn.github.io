@@ -34,12 +34,21 @@ export default function Home() {
             <div className="space-y-8">
             {aboutMe.description && (
               <section className="space-y-4">
-                {/* paragraphs */}
+                {aboutMe.description.split('\n\n').map((paragraph, idx) => (
+                  <p
+                    key={idx}
+                    className="font-serif text-sm leading-relaxed text-zinc-700 [&_a]:underline [&_a]:text-zinc-900 [&_a:hover]:text-zinc-600"
+                    dangerouslySetInnerHTML={{ __html: paragraph }}
+                  />
+                ))}
               </section>
             )}
             <section>
               <div className="rounded-md border border-emerald-200 bg-emerald-50 px-4 py-3 flex items-start gap-3">
-                {/* callout contents */}
+                <p className="font-serif text-sm leading-relaxed text-emerald-900">
+                  <span className="font-semibold">Actively seeking:</span> Summer 2027 Research
+                  Internships in Human–AI Interaction, Sociotechnical AI, and AI Evaluation.
+                </p>
               </div>
             </section>
           </div>
