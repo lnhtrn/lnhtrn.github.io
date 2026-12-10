@@ -11,7 +11,7 @@ export const sectionOrder = [
   Section.News,
   Section.Publication,
   Section.ResearchExperience,
-  Section.WorkExperience,
   Section.Portfolio,
+  Section.WorkExperience,
   Section.Education,
 ];

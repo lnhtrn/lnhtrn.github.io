@@ -64,13 +64,11 @@ export default function FoodDeliveryPage() {
 
              {/* Full report attachment embedded here */}
              <div className="mt-6">
-               <iframe
-                 className="w-full h-full rounded-sm"
-                 src="/data/Final_Report_Group1.pdf" 
-                 title="Full report"
-                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                 allowFullScreen
-               />
+                <iframe
+                  className="w-full h-[80vh] rounded-sm"
+                  src="/data/Final_Report_Group1.pdf"
+                  title="Full report"
+                />
              </div>
 
             </section>

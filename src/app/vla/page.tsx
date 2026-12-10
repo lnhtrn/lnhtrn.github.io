@@ -38,13 +38,11 @@ export default function VLAPage() {
             {/* Poster */}
             <section className="space-y-4">
               {/* Full report attachment embedded here */}
-              <div className="mt-6">
+              <div className="mt-6 aspect-[4/3] w-full">
                 <iframe
                   className="w-full h-full rounded-sm"
-                  src="/data/VLAPosterPresentation.pdf" 
+                  src="/data/VLAPosterPresentation.pdf"
                   title="Poster Presented"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
                 />
               </div>
             </section>
