@@ -9,9 +9,9 @@ export enum Section {
 
 export const sectionOrder = [
   Section.News,
-  Section.Education,
   Section.Publication,
   Section.ResearchExperience,
-  Section.Portfolio,
   Section.WorkExperience,
+  Section.Portfolio,
+  Section.Education,
 ];
